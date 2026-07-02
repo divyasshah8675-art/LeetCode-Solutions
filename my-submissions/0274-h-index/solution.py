@@ -1,3 +1,4 @@
+
 class Solution(object):
     def hIndex(self, citations):
         """
@@ -12,5 +13,4 @@ class Solution(object):
                 h_index += 1
         
         return h_index
-
 
