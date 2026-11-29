@@ -54,6 +54,7 @@ My LeetCode DSA solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,4 +110,8 @@ My LeetCode DSA solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0062-unique-paths/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
