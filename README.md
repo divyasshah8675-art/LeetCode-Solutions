@@ -22,6 +22,7 @@ My LeetCode DSA solutions
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -92,6 +93,7 @@ My LeetCode DSA solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0062-unique-paths/) | Medium |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Enumeration
@@ -101,6 +103,7 @@ My LeetCode DSA solutions
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -110,8 +113,25 @@ My LeetCode DSA solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0062-unique-paths/) | Medium |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
