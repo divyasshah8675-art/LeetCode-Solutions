@@ -14,6 +14,7 @@ My LeetCode DSA solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
@@ -27,6 +28,7 @@ My LeetCode DSA solutions
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
 ## Prefix Sum
@@ -46,14 +48,17 @@ My LeetCode DSA solutions
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Matrix
@@ -68,11 +73,13 @@ My LeetCode DSA solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/divyasshah8675-art/LeetCode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 ## Backtracking
